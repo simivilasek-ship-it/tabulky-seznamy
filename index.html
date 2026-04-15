@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seznamy a tabulky</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+    <h1>Seznamy a tabulky</h1>
+    <section id="seznamy">
+      <h2>Tvorba seznamů</h2>
+      <h3>Uspořádaný seznam (ordered list)</h3>
+      <ol>
+        <li>Google Chrome</li>
+        <li>Internet Explorer</li>
+        <li>Mozilla Firefox</li>
+      </ol>
+
+      <h3>Neuspořádaný seznam (unordered list)</h3>
+      <ul>
+        <li>IP adresy (např. IPv4: 192.168.23.1, IPv6: )</li>
+        <li>DNS adresy (např. strojka.opava.cz)</li>
+        <li>
+          URL adresy (např.
+          http://moodle.sspu-opava.cz:81/course/view.php?id=95)
+        </li>
+      </ul>
+
+      <h3>Vnořený seznam</h3>
+
+      <ul>
+        <li>
+          <strong>Hardware</strong>
+          <ol type="I">
+            <li>
+              Základní jednotka
+              <ol type="a">
+                <li>procesor (CPU)</li>
+                <li>paměť (RAM)</li>
+                <li>pevný disk (HDD)</li>
+              </ol>
+            </li>
+            <li>
+              Vstupní zařízení
+              <ol type="a">
+                <li>klávesnice</li>
+                <li>myš</li>
+              </ol>
+            </li>
+            <li>
+              Výstupní zařízení
+              <ol type="a">
+                <li>monitor</li>
+                <li>tiskárna</li>
+              </ol>
+            </li>
+          </ol>
+        </li>
+
+        <li>
+          <strong>Software</strong>
+          <ol type="I">
+            <li>
+              Základní programové vybavení
+              <ol type="a">
+                <li>operační systém</li>
+                <li>ovladač</li>
+                <li>firmware</li>
+              </ol>
+            </li>
+            <li>
+              Aplikace
+              <ol type="a">
+                <li>textový editor</li>
+                <li>prohlížeč</li>
+                <li>antivirový program</li>
+              </ol>
+            </li>
+          </ol>
+        </li>
+      </ul>
+
+     <h3>POPISNÝ SEZNAM (DESCRIPTION LIST)</h3>
+
+<dl>
+  <dt><strong>Internet Society (ISOC)</strong></dt>
+  <dd>
+    Mezinárodní organizace pro globální koordinaci a kooperaci v rámci internetu.
+  </dd>
+
+  <dt><strong>World Wide Web Consortium (W3C)</strong></dt>
+  <dd>
+    Mezinárodní konsorcium, jehož členové společně s veřejností vyvíjejí webové
+    standardy pro službu WWW.
+  </dd>
+
+  <dt><strong>Internet Assigned Numbers Authority (IANA)</strong></dt>
+  <dd>
+    Organizace, která dohlíží celosvětově na přidělování IP adres, správu
+    kořenových zón DNS, definování typů médií pro MIME a další náležitosti
+    internetových protokolů.
+  </dd>
+</dl>
+
+    </section>
+    <section id="tabulky">
+      <h2>Tvorba tabulek</h2>
+        <h4>Studijní obory na SŠPU-Opava školní rok 2025-2026 </h4>
+      <table border="1">
+        Komplexní tabulka v HTML může být tvořena záhlavím, tělem a zápatím.
+      Pomocí atributů colspan a rowspan můžeme vytvořit sloučené buňky, které
+      přesahují přes více sloupců i řádků.
+      
+        
+  <caption>Popis tabulky</caption>
+
+  <thead>
+    <tr>
+      <th rowspan="2" scope="col">Název oboru</th>
+      <th rowspan="2" scope="col">Kód oboru</th>
+      <th rowspan="2" scope="col">Počet tříd</th>
+      <th colspan="3" scope="colgroup">Počty žáků</th>
+    </tr>
+    <tr>
+      <th scope="col">chlapci</th>
+      <th scope="col">dívky</th>
+      <th scope="col">celkem</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td scope="row">Informační technologie</td>
+      <td>18-20-M/01</td>
+      <td>5</td>
+      <td>1</td>
+      <td>105</td>
+      <td>106</td>
+    </tr>
+
+    <tr>
+      <td scope="row">Strojírenství</td>
+      <td>23-41-M/01</td>
+      <td>5</td>
+      <td>0</td>
+      <td>135</td>
+      <td>135</td>
+    </tr>
+
+    <tr>
+      <td scope="row">Umělecké obory</td>
+      <td>82-41-M/04, 05, 08</td>
+      <td>3</td>
+      <td>0</td>
+      <td>96</td>
+      <td>96</td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr>
+      <td colspan="2">Celkové údaje</td>
+      <td>13 tříd</td>
+      <td colspan="3">336 žáků</td>
+    </tr>
+  </tfoot>
+
+
+      </table>
+    </section>
+    </div>
+  </body>
+</html>

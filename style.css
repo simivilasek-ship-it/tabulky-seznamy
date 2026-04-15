@@ -1,0 +1,102 @@
+/* Reset + základ */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* lehce šedé pozadí stránky */
+    font-family: Arial, sans-serif;
+
+}
+
+/* Kontejner */
+.container {
+    width: 900px;
+    margin: 0 auto;
+    background-color: rgb(255, 255, 255);
+    min-height: 100vh; /* FIX problému s pozadím */
+    padding-bottom: 30px;
+    border-radius: 8px;
+}
+
+/* Nadpis stránky */
+h1 {
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* H2 – červené pruhy */
+h2 {
+    background-color: #830400;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    margin: 30px 20px 20px;
+}
+
+/* H3 – modré pruhy */
+h3 {
+    
+    color: rgb(0, 52, 131);
+    padding: 8px;
+    
+    border-radius: 6px;
+    margin: 25px 20px 15px;
+}
+dt {
+    color: rgb(0, 0, 0);
+    padding: 8px;
+    
+    border-radius: 6px;
+    margin: 25px 20px 15px;
+}
+
+/* Sekce */
+section {
+    padding: 0 20px;
+}
+
+/* Seznamy */
+ol, ul {
+    margin-left: 40px;
+}
+
+/* Tabulka info text */
+.table-info {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Tabulka */
+table {
+    border-collapse: collapse;
+    width: 500px;
+    margin: 20px auto;
+    font-size: 14px;
+    background-color: white;
+}
+
+th, td {
+    padding: 6px 10px;
+    border: 1px solid #ffffff;
+}
+
+/* Hlavička */
+thead th {
+    background-color: #eaeaea;
+}
+
+/* Patička */
+tfoot td {
+    font-weight: bold;
+    background-color: #f4f4f4;
+}
+
+/* Zarovnání */
+td:first-child {
+    text-align: left;
+}
+
+td:not(:first-child) {
+    text-align: center;
+}
